@@ -1,0 +1,19 @@
+{
+  "name": "glimpse",
+  "version": "0.1.0",
+  "description": "Native micro-UI windows for agents, powered by Glimpse. Show dialogs, forms, charts, rendered Markdown, and floating widgets, and get the user's input back as JSON.",
+  "author": {
+    "name": "Dan MacTough",
+    "url": "https://github.com/danmactough"
+  },
+  "homepage": "https://github.com/danmactough/glimpse-everything",
+  "repository": "https://github.com/danmactough/glimpse-everything",
+  "license": "MIT",
+  "keywords": [
+    "glimpse",
+    "glimpseui",
+    "webview",
+    "native-ui",
+    "dialog"
+  ]
+}

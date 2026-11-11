@@ -1,0 +1,25 @@
+{
+  "name": "glimpse-everything",
+  "version": "0.1.0",
+  "description": "Repo root for the glimpse-everything marketplace. Claude Code and Codex CLI read ./plugin/ instead.",
+  "private": true,
+  "workspaces": [
+    "plugin"
+  ],
+  "type": "module",
+  "homepage": "https://github.com/danmactough/glimpse-everything",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danmactough/glimpse-everything.git"
+  },
+  "author": "Dan MacTough (http://mact.me/)",
+  "license": "MIT",
+  "scripts": {
+    "sync-skill": "node scripts/sync-skill.mjs",
+    "check-skill": "node scripts/sync-skill.mjs --check",
+    "version": "node scripts/version-manifests.mjs $npm_new_version && npm install --package-lock-only --no-audit --no-fund && git add .agents/plugins/marketplace.json .claude-plugin/marketplace.json plugin/.codex-plugin/plugin.json plugin/.claude-plugin/plugin.json plugin/package.json package-lock.json"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

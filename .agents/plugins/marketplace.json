@@ -1,0 +1,31 @@
+{
+  "name": "glimpse-everything",
+  "interface": {
+    "displayName": "Glimpse Everything"
+  },
+  "plugins": [
+    {
+      "name": "glimpse",
+      "description": "Native micro-UI windows for agents, powered by Glimpse (https://github.com/hazat/glimpse). Adds the upstream `glimpse` skill to Codex CLI and Claude Code.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "Engineering",
+      "homepage": "https://github.com/danmactough/glimpse-everything",
+      "keywords": [
+        "glimpse",
+        "glimpseui",
+        "webview",
+        "native-ui",
+        "dialog"
+      ],
+      "source": {
+        "source": "local",
+        "path": "./plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}

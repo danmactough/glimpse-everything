@@ -1,0 +1,34 @@
+{
+  "name": "glimpse",
+  "version": "0.1.0",
+  "description": "Native micro-UI windows for agents, powered by Glimpse. Show dialogs, forms, charts, rendered Markdown, and floating widgets, and get the user's input back as JSON.",
+  "author": {
+    "name": "Dan MacTough",
+    "url": "https://github.com/danmactough"
+  },
+  "homepage": "https://github.com/danmactough/glimpse-everything",
+  "repository": "https://github.com/danmactough/glimpse-everything",
+  "license": "MIT",
+  "keywords": [
+    "glimpse",
+    "glimpseui",
+    "webview",
+    "native-ui",
+    "dialog"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Glimpse",
+    "shortDescription": "Native micro-UI windows: dialogs, forms, charts, widgets",
+    "longDescription": "Adds the upstream Glimpse skill (https://github.com/hazat/glimpse). The agent can open a native WebView window in under 50ms to show HTML, collect input through forms and dialogs, render Markdown or charts, or float a status widget, and receive the user's response as JSON.",
+    "developerName": "Dan MacTough",
+    "category": "Engineering",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://github.com/danmactough/glimpse-everything",
+    "defaultPrompt": [
+      "Use glimpse to ask me which of these options to pick"
+    ]
+  }
+}
