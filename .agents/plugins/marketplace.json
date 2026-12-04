@@ -7,7 +7,7 @@
     {
       "name": "glimpse",
       "description": "Native micro-UI windows for agents, powered by Glimpse (https://github.com/hazat/glimpse). Adds the upstream `glimpse` skill to Codex CLI and Claude Code.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "license": "MIT",
       "category": "Engineering",
       "homepage": "https://github.com/danmactough/glimpse-everything",

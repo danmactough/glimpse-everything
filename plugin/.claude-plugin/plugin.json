@@ -1,6 +1,6 @@
 {
   "name": "glimpse",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Native micro-UI windows for agents, powered by Glimpse. Show dialogs, forms, charts, rendered Markdown, and floating widgets, and get the user's input back as JSON.",
   "author": {
     "name": "Dan MacTough",

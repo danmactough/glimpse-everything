@@ -1,6 +1,6 @@
 {
   "name": "glimpse-everything-plugin",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Claude Code and Codex CLI plugin that exposes the Glimpse skill (https://github.com/hazat/glimpse) and installs glimpseui on first use.",
   "license": "MIT",
