@@ -17,6 +17,7 @@
   "scripts": {
     "sync-skill": "node scripts/sync-skill.mjs",
     "check-skill": "node scripts/sync-skill.mjs --check",
+    "create-patch": "scripts/create-patch.sh",
     "version": "node scripts/version-manifests.mjs $npm_new_version && npm install --package-lock-only --no-audit --no-fund && git add .agents/plugins/marketplace.json .claude-plugin/marketplace.json plugin/.codex-plugin/plugin.json plugin/.claude-plugin/plugin.json plugin/package.json package-lock.json"
   },
   "engines": {
